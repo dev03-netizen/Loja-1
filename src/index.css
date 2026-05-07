@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-shopee: #ee4d2d;
+  --color-pokemon-yellow: #facc15;
+  --color-dark-bg: #050505;
+  --color-dark-section: #0a0a0a;
+}
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-gray-100 font-sans;
+  }
+}
+
+.glass-dark {
+  @apply bg-dark-section/80 backdrop-blur-md border border-white/10;
+}
+
+.gradient-text {
+  @apply text-transparent bg-clip-text bg-gradient-to-r from-pokemon-yellow to-orange-500;
+}
+
+.glow-yellow {
+  @apply shadow-[0_0_20px_rgba(250,204,21,0.15)];
+}
